@@ -68,3 +68,10 @@ dashboard/build/
 .Trashes
 ehthumbs.db
 Thumbs.db
+
+# scratch / not for publication
+_archive_other_sessions/
+.claude/
+results/v2_smoke/
+results/v2_smoke_rev/
+results/v2/runs/*.prev_*/
